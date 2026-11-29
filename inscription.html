@@ -3,48 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inscription - BABYLON House</title>
-        <!-- Font Awesome pour les icônes-->
-     <link rel="stylesheet" href="https://cndjs.cloudflare.com/ajax/libs/font-awesone/
-     6.5.0/css/all.min.css">
-     <!-- Google Font Inter pour BABYLON House -->
-      <link href="https://fonts.googleeapis.com/
-      css2?family=Montserrat:wght@500;700&family=poppi 
-      ns:wght@500;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
-        <!-- Mon CSS-->
-      <link rel="stylesheet" href="style.css">
+    <title>inscription</title>
+    <link rel="stylesheet" href="inscription.css">
 </head>
 <body>
-    <div class="inscription">
-<!-- Petite icône/logo en haut -->
- <div class="logo-wrapper">
-    <img src="logo.jpeg" alt="BABYLON House" class="logo">
-    <span class="brand-name">BABYLON House</span>
-    </div>
- </div>  
-     <h1 class="page-title">Create account</h1>
- <div class="top-bar"> <span>Aleready using Babylon?</span>
-    <button class="signin-btn">Sign in here</button>
- </div>
- <label>First name*</label>
-     <i class="fa-solid fa-user"></i>
-    <input type="text" placeholder="First name">
-  <label>Last name*</label>
-    <i class="fa-solid fa-user"></i>
-    <input type="text" placeholder="Last name">
-  <label>Phone number*</label>
-     <i class="fa-solid fa-user"></i>
-    <input type="tel" placeholder="Phone number">
- 
- <label>Email address*</label>
-     <i class="fa-solid fa-user"></i>
-    <input type="email" placeholder="Email address">
-  <div class="terms">
-    <input type="checkbox">
-    I accept the terms and condition
- </div>
- <button class="bns-create">Create account</button>
-</form>  
-<script src="script.js"></script> 
+    <section>
+        <h1>LISTE DE PRÉSENCE</h1>
+        <label for="date">Date:</label>
+        <input type="date" id="date">
+        <label for="classe">Classe:</label>
+        <select name="classe" id="classe">
+            <option value="Seconde DMW">Seconde DMW</option>
+            <option value="Première DMW">Première DMW</option>
+            <option value="Terminal DMW">Terminal DMW</option>
+            <option value="Seconde III">Seconde III</option>
+            <option value="Première III">Première III</option>
+            <option value="Terminal III">Terminal III</option>
+            <option value="Seconde Minf">Seconde Minf</option>
+            <option value="Première Minf">Première Minf</option>
+            <option value="Terminal Minf">Terminal Minf</option>
+        </select><br><br>
+
+         <form action="inscription.php" method="get">
+            <table border="1">
+                <tr>
+                    <th>NOM & PRÉNOM</th>
+                    <th>HEURE D’ARRIVÉE</th>
+                    <th>PRÉSENT</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="nom" placeholder="nom et prenom">
+                    </td>
+                    <td><input type="time" name="heure"></td>
+                    <td><input type="checkbox" name="present"> OUI</td>
+                </tr>
+            </table><br>
+            <button type="submit">Envoyer</button>
+         </form>
+    </section>
 </body>
 </html>
